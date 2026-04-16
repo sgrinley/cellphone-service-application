@@ -1,22 +1,24 @@
 package com.pluralsight;
 
 public class CellPhone {
-//    Properties for cellphone objects
+
+    //  Properties for cellphone objects
     private int serialNumber;
     private String model;
     private String phoneNumber;
     private String owner;
     private String carrier;
 
-    //    Constructor
-    public CellPhone(int serialNumber, String model, String phoneNumber, String owner, String carrier) {
+    //  Constructor
+    public CellPhone() {
         this.serialNumber = serialNumber;
         this.model = model;
         this.phoneNumber = phoneNumber;
         this.owner = owner;
         this.carrier = carrier;
     }
-        //  Create Getters & Setters
+
+    //  Create Getters & Setters
     public int getSerialNumber() {
         return serialNumber;
     }
